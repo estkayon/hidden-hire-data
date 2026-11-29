@@ -1,5 +1,5 @@
 {
-  "run_at": "2026-11-29T02:12:38.785326+00:00",
+  "run_at": "2026-11-29T10:35:40.006073+00:00",
   "sources": [
     {
       "source": "greenhouse",
@@ -33,8 +33,8 @@
     },
     {
       "source": "smartrecruiters",
-      "jobs_found": 49,
-      "jobs_kept": 49,
+      "jobs_found": 32,
+      "jobs_kept": 32,
       "errors": []
     },
     {
@@ -81,8 +81,8 @@
     },
     {
       "source": "remotive",
-      "jobs_found": 16,
-      "jobs_kept": 1,
+      "jobs_found": 0,
+      "jobs_kept": 0,
       "errors": []
     },
     {
@@ -100,7 +100,7 @@
     {
       "source": "jobicy",
       "jobs_found": 500,
-      "jobs_kept": 29,
+      "jobs_kept": 27,
       "errors": []
     },
     {
@@ -112,13 +112,13 @@
     {
       "source": "arbeitnow",
       "jobs_found": 300,
-      "jobs_kept": 38,
+      "jobs_kept": 34,
       "errors": []
     },
     {
       "source": "arbeitsagentur",
-      "jobs_found": 19,
-      "jobs_kept": 6,
+      "jobs_found": 35,
+      "jobs_kept": 11,
       "errors": []
     },
     {
@@ -129,8 +129,8 @@
     },
     {
       "source": "reed",
-      "jobs_found": 678,
-      "jobs_kept": 108,
+      "jobs_found": 682,
+      "jobs_kept": 115,
       "errors": []
     },
     {
@@ -141,14 +141,9 @@
     },
     {
       "source": "seek",
-      "jobs_found": 174,
-      "jobs_kept": 39,
-      "errors": [
-        "seek/MY-Main: HTTP 403",
-        "seek/PH-Main: HTTP 403",
-        "seek/SG-Main: HTTP 403",
-        "seek/TH-Main: HTTP 403"
-      ]
+      "jobs_found": 0,
+      "jobs_kept": 0,
+      "errors": []
     },
     {
       "source": "remoteintegrity",
