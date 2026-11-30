@@ -1,15 +1,15 @@
 {
-  "run_at": "2026-11-29T19:22:35.361671+00:00",
+  "run_at": "2026-11-30T01:58:57.512357+00:00",
   "sources": [
     {
       "source": "greenhouse",
-      "jobs_found": 2260,
-      "jobs_kept": 16,
+      "jobs_found": 2257,
+      "jobs_kept": 15,
       "errors": []
     },
     {
       "source": "lever",
-      "jobs_found": 657,
+      "jobs_found": 653,
       "jobs_kept": 2,
       "errors": []
     },
@@ -94,7 +94,7 @@
     {
       "source": "himalayas",
       "jobs_found": 500,
-      "jobs_kept": 128,
+      "jobs_kept": 153,
       "errors": []
     },
     {
@@ -112,25 +112,25 @@
     {
       "source": "arbeitnow",
       "jobs_found": 300,
-      "jobs_kept": 12,
+      "jobs_kept": 19,
       "errors": []
     },
     {
       "source": "arbeitsagentur",
-      "jobs_found": 36,
-      "jobs_kept": 11,
+      "jobs_found": 23,
+      "jobs_kept": 9,
       "errors": []
     },
     {
       "source": "mycareersfuture",
-      "jobs_found": 319,
-      "jobs_kept": 141,
+      "jobs_found": 325,
+      "jobs_kept": 134,
       "errors": []
     },
     {
       "source": "reed",
-      "jobs_found": 674,
-      "jobs_kept": 113,
+      "jobs_found": 676,
+      "jobs_kept": 102,
       "errors": []
     },
     {
@@ -141,9 +141,14 @@
     },
     {
       "source": "seek",
-      "jobs_found": 0,
-      "jobs_kept": 0,
-      "errors": []
+      "jobs_found": 173,
+      "jobs_kept": 40,
+      "errors": [
+        "seek/MY-Main: HTTP 403",
+        "seek/PH-Main: HTTP 403",
+        "seek/SG-Main: HTTP 403",
+        "seek/TH-Main: HTTP 403"
+      ]
     },
     {
       "source": "remoteintegrity",
@@ -167,8 +172,8 @@
     },
     {
       "source": "japandev",
-      "jobs_found": 154,
-      "jobs_kept": 1,
+      "jobs_found": 155,
+      "jobs_kept": 2,
       "errors": []
     }
   ]
