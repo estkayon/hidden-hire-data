@@ -1,51 +1,51 @@
 {
-  "run_at": "2026-11-30T11:46:47.588612+00:00",
+  "run_at": "2026-12-01T02:25:53.166937+00:00",
   "sources": [
     {
       "source": "greenhouse",
-      "jobs_found": 2242,
+      "jobs_found": 2233,
       "jobs_kept": 14,
       "errors": []
     },
     {
       "source": "lever",
-      "jobs_found": 656,
-      "jobs_kept": 2,
+      "jobs_found": 662,
+      "jobs_kept": 1,
       "errors": []
     },
     {
       "source": "ashby",
-      "jobs_found": 1892,
-      "jobs_kept": 33,
+      "jobs_found": 1884,
+      "jobs_kept": 29,
       "errors": []
     },
     {
       "source": "workable",
-      "jobs_found": 178,
+      "jobs_found": 177,
       "jobs_kept": 0,
       "errors": []
     },
     {
       "source": "recruitee",
-      "jobs_found": 37,
+      "jobs_found": 35,
       "jobs_kept": 0,
       "errors": []
     },
     {
       "source": "smartrecruiters",
-      "jobs_found": 30,
-      "jobs_kept": 30,
+      "jobs_found": 31,
+      "jobs_kept": 31,
       "errors": []
     },
     {
       "source": "personio",
-      "jobs_found": 64,
+      "jobs_found": 63,
       "jobs_kept": 0,
       "errors": []
     },
     {
       "source": "teamtailor",
-      "jobs_found": 87,
+      "jobs_found": 85,
       "jobs_kept": 0,
       "errors": []
     },
@@ -76,13 +76,13 @@
     {
       "source": "remoteok",
       "jobs_found": 100,
-      "jobs_kept": 6,
+      "jobs_kept": 5,
       "errors": []
     },
     {
       "source": "remotive",
-      "jobs_found": 0,
-      "jobs_kept": 0,
+      "jobs_found": 15,
+      "jobs_kept": 1,
       "errors": []
     },
     {
@@ -94,7 +94,7 @@
     {
       "source": "himalayas",
       "jobs_found": 500,
-      "jobs_kept": 140,
+      "jobs_kept": 97,
       "errors": []
     },
     {
@@ -112,25 +112,25 @@
     {
       "source": "arbeitnow",
       "jobs_found": 300,
-      "jobs_kept": 24,
+      "jobs_kept": 16,
       "errors": []
     },
     {
       "source": "arbeitsagentur",
-      "jobs_found": 133,
-      "jobs_kept": 32,
+      "jobs_found": 172,
+      "jobs_kept": 34,
       "errors": []
     },
     {
       "source": "mycareersfuture",
-      "jobs_found": 318,
-      "jobs_kept": 131,
+      "jobs_found": 324,
+      "jobs_kept": 133,
       "errors": []
     },
     {
       "source": "reed",
-      "jobs_found": 686,
-      "jobs_kept": 122,
+      "jobs_found": 675,
+      "jobs_kept": 123,
       "errors": []
     },
     {
@@ -141,9 +141,14 @@
     },
     {
       "source": "seek",
-      "jobs_found": 0,
-      "jobs_kept": 0,
-      "errors": []
+      "jobs_found": 164,
+      "jobs_kept": 35,
+      "errors": [
+        "seek/MY-Main: HTTP 403",
+        "seek/PH-Main: HTTP 403",
+        "seek/SG-Main: HTTP 403",
+        "seek/TH-Main: HTTP 403"
+      ]
     },
     {
       "source": "remoteintegrity",
@@ -167,7 +172,7 @@
     },
     {
       "source": "japandev",
-      "jobs_found": 155,
+      "jobs_found": 154,
       "jobs_kept": 2,
       "errors": []
     }
