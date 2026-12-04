@@ -1,51 +1,51 @@
 {
-  "run_at": "2026-12-04T10:18:16.213485+00:00",
+  "run_at": "2026-12-04T19:45:13.959567+00:00",
   "sources": [
     {
       "source": "greenhouse",
-      "jobs_found": 2266,
-      "jobs_kept": 9,
+      "jobs_found": 2256,
+      "jobs_kept": 10,
       "errors": []
     },
     {
       "source": "lever",
       "jobs_found": 674,
-      "jobs_kept": 6,
+      "jobs_kept": 11,
       "errors": []
     },
     {
       "source": "ashby",
-      "jobs_found": 1888,
+      "jobs_found": 1885,
       "jobs_kept": 29,
       "errors": []
     },
     {
       "source": "workable",
-      "jobs_found": 176,
+      "jobs_found": 175,
       "jobs_kept": 0,
       "errors": []
     },
     {
       "source": "recruitee",
-      "jobs_found": 34,
+      "jobs_found": 33,
       "jobs_kept": 0,
       "errors": []
     },
     {
       "source": "smartrecruiters",
-      "jobs_found": 53,
-      "jobs_kept": 53,
+      "jobs_found": 52,
+      "jobs_kept": 52,
       "errors": []
     },
     {
       "source": "personio",
-      "jobs_found": 60,
+      "jobs_found": 57,
       "jobs_kept": 0,
       "errors": []
     },
     {
       "source": "teamtailor",
-      "jobs_found": 83,
+      "jobs_found": 84,
       "jobs_kept": 0,
       "errors": []
     },
@@ -81,8 +81,8 @@
     },
     {
       "source": "remotive",
-      "jobs_found": 0,
-      "jobs_kept": 0,
+      "jobs_found": 16,
+      "jobs_kept": 1,
       "errors": []
     },
     {
@@ -94,49 +94,51 @@
     {
       "source": "himalayas",
       "jobs_found": 500,
-      "jobs_kept": 36,
+      "jobs_kept": 50,
       "errors": []
     },
     {
       "source": "jobicy",
       "jobs_found": 500,
-      "jobs_kept": 62,
+      "jobs_kept": 58,
       "errors": []
     },
     {
       "source": "workingnomads",
-      "jobs_found": 39,
+      "jobs_found": 38,
       "jobs_kept": 0,
       "errors": []
     },
     {
       "source": "arbeitnow",
       "jobs_found": 300,
-      "jobs_kept": 30,
+      "jobs_kept": 27,
       "errors": []
     },
     {
       "source": "arbeitsagentur",
-      "jobs_found": 221,
-      "jobs_kept": 63,
-      "errors": []
+      "jobs_found": 270,
+      "jobs_kept": 76,
+      "errors": [
+        "arbeitsagentur: bad job (KeyError)"
+      ]
     },
     {
       "source": "mycareersfuture",
-      "jobs_found": 334,
-      "jobs_kept": 126,
-      "errors": []
-    },
-    {
-      "source": "reed",
-      "jobs_found": 670,
+      "jobs_found": 331,
       "jobs_kept": 127,
       "errors": []
     },
     {
+      "source": "reed",
+      "jobs_found": 676,
+      "jobs_kept": 130,
+      "errors": []
+    },
+    {
       "source": "hackernews",
-      "jobs_found": 147,
-      "jobs_kept": 41,
+      "jobs_found": 151,
+      "jobs_kept": 43,
       "errors": []
     },
     {
