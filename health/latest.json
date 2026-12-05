@@ -1,9 +1,9 @@
 {
-  "run_at": "2026-12-05T02:29:59.350576+00:00",
+  "run_at": "2026-12-05T12:08:58.666875+00:00",
   "sources": [
     {
       "source": "greenhouse",
-      "jobs_found": 2274,
+      "jobs_found": 2275,
       "jobs_kept": 11,
       "errors": []
     },
@@ -16,7 +16,7 @@
     {
       "source": "ashby",
       "jobs_found": 1898,
-      "jobs_kept": 27,
+      "jobs_kept": 26,
       "errors": []
     },
     {
@@ -81,7 +81,7 @@
     },
     {
       "source": "remotive",
-      "jobs_found": 16,
+      "jobs_found": 15,
       "jobs_kept": 1,
       "errors": []
     },
@@ -100,12 +100,12 @@
     {
       "source": "jobicy",
       "jobs_found": 500,
-      "jobs_kept": 58,
+      "jobs_kept": 69,
       "errors": []
     },
     {
       "source": "workingnomads",
-      "jobs_found": 38,
+      "jobs_found": 37,
       "jobs_kept": 0,
       "errors": []
     },
@@ -117,22 +117,22 @@
     },
     {
       "source": "arbeitsagentur",
-      "jobs_found": 163,
-      "jobs_kept": 34,
+      "jobs_found": 174,
+      "jobs_kept": 39,
       "errors": [
         "arbeitsagentur: bad job (KeyError)"
       ]
     },
     {
       "source": "mycareersfuture",
-      "jobs_found": 333,
-      "jobs_kept": 125,
+      "jobs_found": 334,
+      "jobs_kept": 128,
       "errors": []
     },
     {
       "source": "reed",
-      "jobs_found": 673,
-      "jobs_kept": 107,
+      "jobs_found": 671,
+      "jobs_kept": 105,
       "errors": []
     },
     {
@@ -143,8 +143,8 @@
     },
     {
       "source": "seek",
-      "jobs_found": 161,
-      "jobs_kept": 39,
+      "jobs_found": 159,
+      "jobs_kept": 37,
       "errors": [
         "seek/MY-Main: HTTP 403",
         "seek/PH-Main: HTTP 403",
