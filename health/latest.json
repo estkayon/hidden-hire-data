@@ -1,9 +1,9 @@
 {
-  "run_at": "2026-12-06T02:24:37.436529+00:00",
+  "run_at": "2026-12-06T12:06:02.845668+00:00",
   "sources": [
     {
       "source": "greenhouse",
-      "jobs_found": 2272,
+      "jobs_found": 2267,
       "jobs_kept": 11,
       "errors": []
     },
@@ -33,8 +33,8 @@
     },
     {
       "source": "smartrecruiters",
-      "jobs_found": 50,
-      "jobs_kept": 50,
+      "jobs_found": 46,
+      "jobs_kept": 46,
       "errors": []
     },
     {
@@ -51,7 +51,7 @@
     },
     {
       "source": "manatal",
-      "jobs_found": 26,
+      "jobs_found": 25,
       "jobs_kept": 2,
       "errors": []
     },
@@ -76,12 +76,12 @@
     {
       "source": "remoteok",
       "jobs_found": 99,
-      "jobs_kept": 4,
+      "jobs_kept": 5,
       "errors": []
     },
     {
       "source": "remotive",
-      "jobs_found": 15,
+      "jobs_found": 14,
       "jobs_kept": 1,
       "errors": []
     },
@@ -94,13 +94,13 @@
     {
       "source": "himalayas",
       "jobs_found": 500,
-      "jobs_kept": 37,
+      "jobs_kept": 51,
       "errors": []
     },
     {
       "source": "jobicy",
       "jobs_found": 500,
-      "jobs_kept": 72,
+      "jobs_kept": 50,
       "errors": []
     },
     {
@@ -112,25 +112,25 @@
     {
       "source": "arbeitnow",
       "jobs_found": 300,
-      "jobs_kept": 26,
+      "jobs_kept": 17,
       "errors": []
     },
     {
       "source": "arbeitsagentur",
-      "jobs_found": 16,
-      "jobs_kept": 7,
+      "jobs_found": 31,
+      "jobs_kept": 9,
       "errors": []
     },
     {
       "source": "mycareersfuture",
-      "jobs_found": 331,
-      "jobs_kept": 123,
+      "jobs_found": 327,
+      "jobs_kept": 120,
       "errors": []
     },
     {
       "source": "reed",
-      "jobs_found": 673,
-      "jobs_kept": 101,
+      "jobs_found": 674,
+      "jobs_kept": 103,
       "errors": []
     },
     {
@@ -142,7 +142,7 @@
     {
       "source": "seek",
       "jobs_found": 155,
-      "jobs_kept": 38,
+      "jobs_kept": 40,
       "errors": [
         "seek/MY-Main: HTTP 403",
         "seek/PH-Main: HTTP 403",
