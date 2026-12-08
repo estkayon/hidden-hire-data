@@ -1,40 +1,40 @@
 {
-  "run_at": "2026-12-07T13:42:27.438778+00:00",
+  "run_at": "2026-12-08T03:36:25.505632+00:00",
   "sources": [
     {
       "source": "greenhouse",
-      "jobs_found": 2266,
+      "jobs_found": 2272,
       "jobs_kept": 12,
       "errors": []
     },
     {
       "source": "lever",
-      "jobs_found": 671,
-      "jobs_kept": 11,
+      "jobs_found": 670,
+      "jobs_kept": 12,
       "errors": []
     },
     {
       "source": "ashby",
-      "jobs_found": 1893,
-      "jobs_kept": 23,
+      "jobs_found": 1880,
+      "jobs_kept": 24,
       "errors": []
     },
     {
       "source": "workable",
-      "jobs_found": 176,
+      "jobs_found": 172,
       "jobs_kept": 0,
       "errors": []
     },
     {
       "source": "recruitee",
-      "jobs_found": 31,
+      "jobs_found": 32,
       "jobs_kept": 0,
       "errors": []
     },
     {
       "source": "smartrecruiters",
-      "jobs_found": 47,
-      "jobs_kept": 47,
+      "jobs_found": 48,
+      "jobs_kept": 48,
       "errors": []
     },
     {
@@ -45,7 +45,7 @@
     },
     {
       "source": "teamtailor",
-      "jobs_found": 84,
+      "jobs_found": 85,
       "jobs_kept": 0,
       "errors": []
     },
@@ -75,14 +75,14 @@
     },
     {
       "source": "remoteok",
-      "jobs_found": 99,
+      "jobs_found": 100,
       "jobs_kept": 6,
       "errors": []
     },
     {
       "source": "remotive",
-      "jobs_found": 14,
-      "jobs_kept": 1,
+      "jobs_found": 0,
+      "jobs_kept": 0,
       "errors": []
     },
     {
@@ -94,13 +94,13 @@
     {
       "source": "himalayas",
       "jobs_found": 500,
-      "jobs_kept": 27,
+      "jobs_kept": 38,
       "errors": []
     },
     {
       "source": "jobicy",
       "jobs_found": 500,
-      "jobs_kept": 44,
+      "jobs_kept": 41,
       "errors": []
     },
     {
@@ -112,43 +112,40 @@
     {
       "source": "arbeitnow",
       "jobs_found": 300,
-      "jobs_kept": 37,
+      "jobs_kept": 28,
       "errors": []
     },
     {
       "source": "arbeitsagentur",
-      "jobs_found": 106,
-      "jobs_kept": 31,
+      "jobs_found": 131,
+      "jobs_kept": 34,
       "errors": []
     },
     {
       "source": "mycareersfuture",
-      "jobs_found": 317,
-      "jobs_kept": 113,
-      "errors": []
+      "jobs_found": 0,
+      "jobs_kept": 0,
+      "errors": [
+        "mycareersfuture: ReadTimeout"
+      ]
     },
     {
       "source": "reed",
-      "jobs_found": 678,
-      "jobs_kept": 95,
+      "jobs_found": 670,
+      "jobs_kept": 91,
       "errors": []
     },
     {
       "source": "hackernews",
-      "jobs_found": 159,
-      "jobs_kept": 46,
+      "jobs_found": 165,
+      "jobs_kept": 48,
       "errors": []
     },
     {
       "source": "seek",
-      "jobs_found": 158,
-      "jobs_kept": 38,
-      "errors": [
-        "seek/MY-Main: HTTP 403",
-        "seek/PH-Main: HTTP 403",
-        "seek/SG-Main: HTTP 403",
-        "seek/TH-Main: HTTP 403"
-      ]
+      "jobs_found": 0,
+      "jobs_kept": 0,
+      "errors": []
     },
     {
       "source": "remoteintegrity",
