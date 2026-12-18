@@ -1,22 +1,22 @@
 {
-  "run_at": "2026-12-18T16:20:11.672703+00:00",
+  "run_at": "2026-12-18T21:12:52.044774+00:00",
   "sources": [
     {
       "source": "greenhouse",
-      "jobs_found": 2279,
-      "jobs_kept": 19,
+      "jobs_found": 2284,
+      "jobs_kept": 21,
       "errors": []
     },
     {
       "source": "lever",
-      "jobs_found": 553,
+      "jobs_found": 556,
       "jobs_kept": 6,
       "errors": []
     },
     {
       "source": "ashby",
-      "jobs_found": 1854,
-      "jobs_kept": 34,
+      "jobs_found": 1852,
+      "jobs_kept": 35,
       "errors": []
     },
     {
@@ -33,8 +33,8 @@
     },
     {
       "source": "smartrecruiters",
-      "jobs_found": 73,
-      "jobs_kept": 73,
+      "jobs_found": 72,
+      "jobs_kept": 72,
       "errors": []
     },
     {
@@ -94,51 +94,51 @@
     {
       "source": "himalayas",
       "jobs_found": 500,
-      "jobs_kept": 29,
+      "jobs_kept": 45,
       "errors": []
     },
     {
       "source": "jobicy",
       "jobs_found": 500,
-      "jobs_kept": 31,
+      "jobs_kept": 29,
       "errors": []
     },
     {
       "source": "workingnomads",
-      "jobs_found": 43,
-      "jobs_kept": 3,
+      "jobs_found": 42,
+      "jobs_kept": 2,
       "errors": []
     },
     {
       "source": "arbeitnow",
       "jobs_found": 300,
-      "jobs_kept": 19,
+      "jobs_kept": 20,
       "errors": []
     },
     {
       "source": "arbeitsagentur",
-      "jobs_found": 320,
-      "jobs_kept": 98,
+      "jobs_found": 325,
+      "jobs_kept": 99,
       "errors": [
         "arbeitsagentur: bad job (KeyError)"
       ]
     },
     {
       "source": "mycareersfuture",
-      "jobs_found": 314,
+      "jobs_found": 308,
       "jobs_kept": 144,
       "errors": []
     },
     {
       "source": "reed",
-      "jobs_found": 684,
-      "jobs_kept": 88,
+      "jobs_found": 689,
+      "jobs_kept": 81,
       "errors": []
     },
     {
       "source": "hackernews",
       "jobs_found": 199,
-      "jobs_kept": 13,
+      "jobs_kept": 12,
       "errors": []
     },
     {
