@@ -1,9 +1,9 @@
 {
-  "run_at": "2026-12-20T06:31:29.389499+00:00",
+  "run_at": "2026-12-20T13:28:58.679310+00:00",
   "sources": [
     {
       "source": "greenhouse",
-      "jobs_found": 2289,
+      "jobs_found": 2288,
       "jobs_kept": 12,
       "errors": []
     },
@@ -15,8 +15,8 @@
     },
     {
       "source": "ashby",
-      "jobs_found": 1852,
-      "jobs_kept": 37,
+      "jobs_found": 1850,
+      "jobs_kept": 36,
       "errors": []
     },
     {
@@ -33,8 +33,8 @@
     },
     {
       "source": "smartrecruiters",
-      "jobs_found": 67,
-      "jobs_kept": 67,
+      "jobs_found": 65,
+      "jobs_kept": 65,
       "errors": []
     },
     {
@@ -76,12 +76,12 @@
     {
       "source": "remoteok",
       "jobs_found": 99,
-      "jobs_kept": 3,
+      "jobs_kept": 6,
       "errors": []
     },
     {
       "source": "remotive",
-      "jobs_found": 13,
+      "jobs_found": 14,
       "jobs_kept": 0,
       "errors": []
     },
@@ -94,13 +94,13 @@
     {
       "source": "himalayas",
       "jobs_found": 500,
-      "jobs_kept": 46,
+      "jobs_kept": 37,
       "errors": []
     },
     {
       "source": "jobicy",
       "jobs_found": 500,
-      "jobs_kept": 35,
+      "jobs_kept": 40,
       "errors": []
     },
     {
@@ -112,38 +112,45 @@
     {
       "source": "arbeitnow",
       "jobs_found": 300,
-      "jobs_kept": 36,
+      "jobs_kept": 29,
       "errors": []
     },
     {
       "source": "arbeitsagentur",
-      "jobs_found": 30,
+      "jobs_found": 34,
       "jobs_kept": 7,
       "errors": []
     },
     {
       "source": "mycareersfuture",
-      "jobs_found": 297,
-      "jobs_kept": 115,
+      "jobs_found": 298,
+      "jobs_kept": 116,
       "errors": []
     },
     {
       "source": "reed",
-      "jobs_found": 692,
-      "jobs_kept": 72,
+      "jobs_found": 694,
+      "jobs_kept": 71,
       "errors": []
     },
     {
       "source": "hackernews",
       "jobs_found": 197,
-      "jobs_kept": 9,
+      "jobs_kept": 8,
       "errors": []
     },
     {
       "source": "seek",
       "jobs_found": 0,
       "jobs_kept": 0,
-      "errors": []
+      "errors": [
+        "seek/AU-Main: HTTP 403",
+        "seek/NZ-Main: HTTP 403",
+        "seek/MY-Main: HTTP 403",
+        "seek/PH-Main: HTTP 403",
+        "seek/SG-Main: HTTP 403",
+        "seek/TH-Main: HTTP 403"
+      ]
     },
     {
       "source": "remoteintegrity",
