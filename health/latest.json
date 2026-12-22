@@ -1,9 +1,9 @@
 {
-  "run_at": "2026-12-22T09:03:53.817259+00:00",
+  "run_at": "2026-12-22T16:54:52.648246+00:00",
   "sources": [
     {
       "source": "greenhouse",
-      "jobs_found": 2272,
+      "jobs_found": 2260,
       "jobs_kept": 11,
       "errors": []
     },
@@ -15,37 +15,37 @@
     },
     {
       "source": "ashby",
-      "jobs_found": 1824,
+      "jobs_found": 1814,
       "jobs_kept": 27,
       "errors": []
     },
     {
       "source": "workable",
-      "jobs_found": 176,
-      "jobs_kept": 3,
+      "jobs_found": 177,
+      "jobs_kept": 4,
       "errors": []
     },
     {
       "source": "recruitee",
-      "jobs_found": 34,
+      "jobs_found": 33,
       "jobs_kept": 1,
       "errors": []
     },
     {
       "source": "smartrecruiters",
-      "jobs_found": 52,
-      "jobs_kept": 52,
+      "jobs_found": 53,
+      "jobs_kept": 53,
       "errors": []
     },
     {
       "source": "personio",
-      "jobs_found": 55,
+      "jobs_found": 57,
       "jobs_kept": 0,
       "errors": []
     },
     {
       "source": "teamtailor",
-      "jobs_found": 76,
+      "jobs_found": 75,
       "jobs_kept": 0,
       "errors": []
     },
@@ -57,7 +57,7 @@
     },
     {
       "source": "wordpress",
-      "jobs_found": 12,
+      "jobs_found": 14,
       "jobs_kept": 0,
       "errors": []
     },
@@ -76,7 +76,7 @@
     {
       "source": "remoteok",
       "jobs_found": 99,
-      "jobs_kept": 7,
+      "jobs_kept": 6,
       "errors": []
     },
     {
@@ -94,7 +94,7 @@
     {
       "source": "himalayas",
       "jobs_found": 500,
-      "jobs_kept": 77,
+      "jobs_kept": 25,
       "errors": []
     },
     {
@@ -112,25 +112,25 @@
     {
       "source": "arbeitnow",
       "jobs_found": 300,
-      "jobs_kept": 23,
+      "jobs_kept": 18,
       "errors": []
     },
     {
       "source": "arbeitsagentur",
-      "jobs_found": 202,
-      "jobs_kept": 45,
+      "jobs_found": 278,
+      "jobs_kept": 72,
       "errors": []
     },
     {
       "source": "mycareersfuture",
-      "jobs_found": 297,
-      "jobs_kept": 103,
+      "jobs_found": 306,
+      "jobs_kept": 104,
       "errors": []
     },
     {
       "source": "reed",
-      "jobs_found": 681,
-      "jobs_kept": 69,
+      "jobs_found": 676,
+      "jobs_kept": 71,
       "errors": []
     },
     {
