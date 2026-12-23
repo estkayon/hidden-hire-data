@@ -1,27 +1,27 @@
 {
-  "run_at": "2026-12-23T10:18:47.935629+00:00",
+  "run_at": "2026-12-23T17:56:34.243496+00:00",
   "sources": [
     {
       "source": "greenhouse",
-      "jobs_found": 2269,
+      "jobs_found": 2268,
       "jobs_kept": 12,
       "errors": []
     },
     {
       "source": "lever",
-      "jobs_found": 550,
-      "jobs_kept": 5,
+      "jobs_found": 548,
+      "jobs_kept": 7,
       "errors": []
     },
     {
       "source": "ashby",
-      "jobs_found": 1816,
+      "jobs_found": 1790,
       "jobs_kept": 27,
       "errors": []
     },
     {
       "source": "workable",
-      "jobs_found": 176,
+      "jobs_found": 179,
       "jobs_kept": 4,
       "errors": []
     },
@@ -39,13 +39,13 @@
     },
     {
       "source": "personio",
-      "jobs_found": 57,
+      "jobs_found": 61,
       "jobs_kept": 0,
       "errors": []
     },
     {
       "source": "teamtailor",
-      "jobs_found": 76,
+      "jobs_found": 75,
       "jobs_kept": 0,
       "errors": []
     },
@@ -94,13 +94,13 @@
     {
       "source": "himalayas",
       "jobs_found": 500,
-      "jobs_kept": 35,
+      "jobs_kept": 43,
       "errors": []
     },
     {
       "source": "jobicy",
       "jobs_found": 500,
-      "jobs_kept": 30,
+      "jobs_kept": 29,
       "errors": []
     },
     {
@@ -112,30 +112,30 @@
     {
       "source": "arbeitnow",
       "jobs_found": 300,
-      "jobs_kept": 23,
+      "jobs_kept": 14,
       "errors": []
     },
     {
       "source": "arbeitsagentur",
-      "jobs_found": 235,
-      "jobs_kept": 67,
+      "jobs_found": 282,
+      "jobs_kept": 83,
       "errors": []
     },
     {
       "source": "mycareersfuture",
-      "jobs_found": 318,
-      "jobs_kept": 103,
+      "jobs_found": 313,
+      "jobs_kept": 102,
       "errors": []
     },
     {
       "source": "reed",
-      "jobs_found": 674,
-      "jobs_kept": 73,
+      "jobs_found": 666,
+      "jobs_kept": 82,
       "errors": []
     },
     {
       "source": "hackernews",
-      "jobs_found": 196,
+      "jobs_found": 195,
       "jobs_kept": 4,
       "errors": []
     },
