@@ -1,10 +1,10 @@
 {
-  "run_at": "2026-12-25T20:36:36.383742+00:00",
+  "run_at": "2026-12-26T01:16:41.538452+00:00",
   "sources": [
     {
       "source": "greenhouse",
       "jobs_found": 2282,
-      "jobs_kept": 11,
+      "jobs_kept": 9,
       "errors": []
     },
     {
@@ -22,7 +22,7 @@
     {
       "source": "workable",
       "jobs_found": 178,
-      "jobs_kept": 3,
+      "jobs_kept": 2,
       "errors": []
     },
     {
@@ -112,38 +112,45 @@
     {
       "source": "arbeitnow",
       "jobs_found": 300,
-      "jobs_kept": 23,
+      "jobs_kept": 24,
       "errors": []
     },
     {
       "source": "arbeitsagentur",
-      "jobs_found": 122,
-      "jobs_kept": 39,
+      "jobs_found": 49,
+      "jobs_kept": 9,
       "errors": []
     },
     {
       "source": "mycareersfuture",
       "jobs_found": 310,
-      "jobs_kept": 100,
+      "jobs_kept": 93,
       "errors": []
     },
     {
       "source": "reed",
-      "jobs_found": 666,
-      "jobs_kept": 65,
+      "jobs_found": 665,
+      "jobs_kept": 61,
       "errors": []
     },
     {
       "source": "hackernews",
       "jobs_found": 195,
-      "jobs_kept": 2,
+      "jobs_kept": 1,
       "errors": []
     },
     {
       "source": "seek",
       "jobs_found": 0,
       "jobs_kept": 0,
-      "errors": []
+      "errors": [
+        "seek/AU-Main: HTTP 403",
+        "seek/NZ-Main: HTTP 403",
+        "seek/MY-Main: HTTP 403",
+        "seek/PH-Main: HTTP 403",
+        "seek/SG-Main: HTTP 403",
+        "seek/TH-Main: HTTP 403"
+      ]
     },
     {
       "source": "remoteintegrity",
