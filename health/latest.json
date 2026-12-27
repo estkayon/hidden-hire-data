@@ -1,5 +1,5 @@
 {
-  "run_at": "2026-12-27T13:30:21.815978+00:00",
+  "run_at": "2026-12-27T18:55:11.027677+00:00",
   "sources": [
     {
       "source": "greenhouse",
@@ -10,13 +10,13 @@
     {
       "source": "lever",
       "jobs_found": 548,
-      "jobs_kept": 4,
+      "jobs_kept": 3,
       "errors": []
     },
     {
       "source": "ashby",
-      "jobs_found": 1780,
-      "jobs_kept": 16,
+      "jobs_found": 1779,
+      "jobs_kept": 15,
       "errors": []
     },
     {
@@ -94,25 +94,25 @@
     {
       "source": "himalayas",
       "jobs_found": 500,
-      "jobs_kept": 30,
+      "jobs_kept": 32,
       "errors": []
     },
     {
       "source": "jobicy",
       "jobs_found": 500,
-      "jobs_kept": 51,
+      "jobs_kept": 48,
       "errors": []
     },
     {
       "source": "workingnomads",
-      "jobs_found": 35,
+      "jobs_found": 34,
       "jobs_kept": 0,
       "errors": []
     },
     {
       "source": "arbeitnow",
       "jobs_found": 300,
-      "jobs_kept": 23,
+      "jobs_kept": 18,
       "errors": []
     },
     {
@@ -123,13 +123,13 @@
     },
     {
       "source": "mycareersfuture",
-      "jobs_found": 313,
-      "jobs_kept": 90,
+      "jobs_found": 314,
+      "jobs_kept": 89,
       "errors": []
     },
     {
       "source": "reed",
-      "jobs_found": 692,
+      "jobs_found": 667,
       "jobs_kept": 54,
       "errors": []
     },
@@ -143,14 +143,7 @@
       "source": "seek",
       "jobs_found": 0,
       "jobs_kept": 0,
-      "errors": [
-        "seek/AU-Main: HTTP 403",
-        "seek/NZ-Main: HTTP 403",
-        "seek/MY-Main: HTTP 403",
-        "seek/PH-Main: HTTP 403",
-        "seek/SG-Main: HTTP 403",
-        "seek/TH-Main: HTTP 403"
-      ]
+      "errors": []
     },
     {
       "source": "remoteintegrity",
