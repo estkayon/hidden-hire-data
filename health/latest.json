@@ -1,5 +1,5 @@
 {
-  "run_at": "2026-12-30T17:43:41.905075+00:00",
+  "run_at": "2026-12-30T23:43:02.330375+00:00",
   "sources": [
     {
       "source": "greenhouse",
@@ -9,13 +9,13 @@
     },
     {
       "source": "lever",
-      "jobs_found": 541,
+      "jobs_found": 540,
       "jobs_kept": 2,
       "errors": []
     },
     {
       "source": "ashby",
-      "jobs_found": 1776,
+      "jobs_found": 1775,
       "jobs_kept": 2,
       "errors": []
     },
@@ -94,13 +94,13 @@
     {
       "source": "himalayas",
       "jobs_found": 500,
-      "jobs_kept": 32,
+      "jobs_kept": 33,
       "errors": []
     },
     {
       "source": "jobicy",
       "jobs_found": 500,
-      "jobs_kept": 33,
+      "jobs_kept": 34,
       "errors": []
     },
     {
@@ -112,12 +112,12 @@
     {
       "source": "arbeitnow",
       "jobs_found": 300,
-      "jobs_kept": 19,
+      "jobs_kept": 22,
       "errors": []
     },
     {
       "source": "arbeitsagentur",
-      "jobs_found": 142,
+      "jobs_found": 143,
       "jobs_kept": 70,
       "errors": []
     },
@@ -129,7 +129,7 @@
     },
     {
       "source": "reed",
-      "jobs_found": 683,
+      "jobs_found": 664,
       "jobs_kept": 51,
       "errors": []
     },
