@@ -1,10 +1,10 @@
 {
-  "run_at": "2027-01-01T11:17:32.815649+00:00",
+  "run_at": "2027-01-01T19:58:07.777526+00:00",
   "sources": [
     {
       "source": "greenhouse",
       "jobs_found": 2272,
-      "jobs_kept": 1,
+      "jobs_kept": 0,
       "errors": []
     },
     {
@@ -33,8 +33,8 @@
     },
     {
       "source": "smartrecruiters",
-      "jobs_found": 18,
-      "jobs_kept": 18,
+      "jobs_found": 17,
+      "jobs_kept": 17,
       "errors": []
     },
     {
@@ -76,12 +76,12 @@
     {
       "source": "remoteok",
       "jobs_found": 100,
-      "jobs_kept": 8,
+      "jobs_kept": 9,
       "errors": []
     },
     {
       "source": "remotive",
-      "jobs_found": 0,
+      "jobs_found": 9,
       "jobs_kept": 0,
       "errors": []
     },
@@ -94,13 +94,13 @@
     {
       "source": "himalayas",
       "jobs_found": 500,
-      "jobs_kept": 87,
+      "jobs_kept": 35,
       "errors": []
     },
     {
       "source": "jobicy",
       "jobs_found": 500,
-      "jobs_kept": 29,
+      "jobs_kept": 27,
       "errors": []
     },
     {
@@ -112,13 +112,13 @@
     {
       "source": "arbeitnow",
       "jobs_found": 300,
-      "jobs_kept": 41,
+      "jobs_kept": 28,
       "errors": []
     },
     {
       "source": "arbeitsagentur",
-      "jobs_found": 108,
-      "jobs_kept": 26,
+      "jobs_found": 115,
+      "jobs_kept": 28,
       "errors": []
     },
     {
@@ -129,7 +129,7 @@
     },
     {
       "source": "reed",
-      "jobs_found": 685,
+      "jobs_found": 667,
       "jobs_kept": 47,
       "errors": []
     },
