@@ -1,9 +1,9 @@
 {
-  "run_at": "2027-01-01T02:54:16.384660+00:00",
+  "run_at": "2027-01-01T11:17:32.815649+00:00",
   "sources": [
     {
       "source": "greenhouse",
-      "jobs_found": 2271,
+      "jobs_found": 2272,
       "jobs_kept": 1,
       "errors": []
     },
@@ -16,7 +16,7 @@
     {
       "source": "ashby",
       "jobs_found": 1774,
-      "jobs_kept": 2,
+      "jobs_kept": 0,
       "errors": []
     },
     {
@@ -81,7 +81,7 @@
     },
     {
       "source": "remotive",
-      "jobs_found": 9,
+      "jobs_found": 0,
       "jobs_kept": 0,
       "errors": []
     },
@@ -94,43 +94,43 @@
     {
       "source": "himalayas",
       "jobs_found": 500,
-      "jobs_kept": 46,
+      "jobs_kept": 87,
       "errors": []
     },
     {
       "source": "jobicy",
       "jobs_found": 500,
-      "jobs_kept": 34,
+      "jobs_kept": 29,
       "errors": []
     },
     {
       "source": "workingnomads",
-      "jobs_found": 36,
+      "jobs_found": 35,
       "jobs_kept": 0,
       "errors": []
     },
     {
       "source": "arbeitnow",
       "jobs_found": 300,
-      "jobs_kept": 36,
+      "jobs_kept": 41,
       "errors": []
     },
     {
       "source": "arbeitsagentur",
-      "jobs_found": 38,
-      "jobs_kept": 7,
+      "jobs_found": 108,
+      "jobs_kept": 26,
       "errors": []
     },
     {
       "source": "mycareersfuture",
-      "jobs_found": 314,
-      "jobs_kept": 112,
+      "jobs_found": 312,
+      "jobs_kept": 109,
       "errors": []
     },
     {
       "source": "reed",
-      "jobs_found": 687,
-      "jobs_kept": 48,
+      "jobs_found": 685,
+      "jobs_kept": 47,
       "errors": []
     },
     {
@@ -143,14 +143,7 @@
       "source": "seek",
       "jobs_found": 0,
       "jobs_kept": 0,
-      "errors": [
-        "seek/AU-Main: HTTP 403",
-        "seek/NZ-Main: HTTP 403",
-        "seek/MY-Main: HTTP 403",
-        "seek/PH-Main: HTTP 403",
-        "seek/SG-Main: HTTP 403",
-        "seek/TH-Main: HTTP 403"
-      ]
+      "errors": []
     },
     {
       "source": "remoteintegrity",
